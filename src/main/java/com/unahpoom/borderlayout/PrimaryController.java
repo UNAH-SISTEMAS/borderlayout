@@ -1,5 +1,6 @@
 package com.unahpoom.borderlayout;
 
+import java.io.IOException;
 import java.net.URL;
 import java.util.ResourceBundle;
 import javafx.fxml.FXML;
@@ -64,6 +65,12 @@ public class PrimaryController implements Initializable {
     private static final int MINIMO = 0;
     private static final int MAXIMO = 100;
     private static final int PASO = 10;
+
+    /** Boton "Ver Gráficas >": cambia a la vista secundaria (secondary.fxml). */
+    @FXML
+    private void irAGraficas() throws IOException {
+        App.setRoot("secondary");
+    }
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
